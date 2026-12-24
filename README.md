@@ -6,7 +6,7 @@ Most local businesses still run on phone calls and Instagram DMs. I help them ge
 
 🌐 Portfolio: https://pushkar-portfolio-six.vercel.app
 🏢 Ezsites: https://ezsites.tech · Instagram [@ezsites.dev](https://www.instagram.com/ezsites.dev)
-📩 Email: pushkarmishra244@gmail.com
+📩 Email: pushkarmishra@ezsites.tech
 
 > Current offer: first-client complete website **₹4,999** (limited portfolio offer) — concept sample first, pay only if you like it. DM "WEBSITE" on @ezsites.dev.
 
