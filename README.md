@@ -2,7 +2,8 @@
 
 I build websites and software for local businesses under **Ezsites** — booking websites that turn Instagram/Google visitors into WhatsApp enquiries.
 
-🌐 Portfolio: https://pushkar-portfolio-six.vercel.app
+🌐 Portfolio: [pushkarmishra.is-a.dev](https://pushkarmishra.is-a.dev) — web developer in Darbhanga, Bihar
+📝 Blog: [cab website cost](https://pushkarmishra.is-a.dev/blog/cab-website-cost-india/) · [UP pharmacy website requirements](https://pushkarmishra.is-a.dev/blog/up-pharmacy-website-requirements/)
 🏢 Ezsites: https://ezsites-agency-beige.vercel.app
 📸 Instagram: [@ezsites.dev](https://instagram.com/ezsites.dev)
 ✉️ pushkar@ezsites.tech
@@ -14,6 +15,8 @@ I build websites and software for local businesses under **Ezsites** — booking
 - SEO, GEO and AEO so customers find you on Google and AI search
 
 ## Featured work
+- [Amer Tour Jaipur](https://mockup-amer-tour-and-travels.vercel.app) — complete client cab booking website, agreed Dec 2026
+- [Cab booking website service](https://pushkarmishra.is-a.dev/cab-booking-website-india/) · [Pharmacy website UP](https://pushkarmishra.is-a.dev/pharmacy-website-up/)
 - [Flying Christabel Tours](https://mockup-flying-christabel.vercel.app) — premium tour booking website concept, Mizoram
 - [Cab Booking Demo](https://ezsites-cab-booking-demo.vercel.app) — personalised booking website for cab operators
 - [WhatsApp Booking Link + QR Generator](https://whatsapp-booking-link.vercel.app)
