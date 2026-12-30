@@ -29,7 +29,7 @@ I build websites and software for local businesses under **Ezsites** — booking
 
 **Need a website for your business?** DM [@ezsites.dev](https://instagram.com/ezsites.dev) or email pushkar@ezsites.tech
 
-## All concept websites (128+)
+## All concept websites (190+)
 
 - [9To9 Salon](https://github.com/pushkarmishra244-alt/mockup-9to9-salon) — [live demo](https://mockup-9to9-salon.vercel.app)
 - [Aa Professional Salon](https://github.com/pushkarmishra244-alt/mockup-aa-professional-salon) — [live demo](https://mockup-aa-professional-salon.vercel.app)
